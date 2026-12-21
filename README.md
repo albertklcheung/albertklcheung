@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<a href="https://hackcircuit.com"><b>hackcircuit.com</b></a> &nbsp;·&nbsp; <a href="https://bearever.com/workshop/"><b>My Studio</b></a> &nbsp;·&nbsp; <a href="https://bearever.com"><b>bearever.com</b></a> &nbsp;·&nbsp; <a href="https://www.instagram.com/bengal_cat_kiwi"><b>the cat</b></a>
+<a href="https://hackcircuit.com"><b>hackcircuit.com</b></a> &nbsp;·&nbsp; <a href="https://bearever.com/workshop/"><b>My Studio</b></a> &nbsp;·&nbsp; <a href="https://bearever.com"><b>bearever.com</b></a> &nbsp;·&nbsp; <a href="https://chuchu.one"><b>the cat</b></a>
 
 </div>
 
